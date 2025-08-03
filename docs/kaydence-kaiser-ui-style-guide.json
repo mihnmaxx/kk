@@ -1,0 +1,502 @@
+{
+  "website_analysis": {
+    "brand": "Kaydence & Kaiser",
+    "industry": "Premium Organic Baby & Children's Clothing",
+    "target_audience": "Parents seeking premium, organic children's clothing",
+    "brand_positioning": "Premium, organic, sustainable, elegant"
+  },
+  
+  "color_palette": {
+    "primary_colors": {
+      "brand_white": "#FFFFFF",
+      "soft_cream": "#FDF8F3",
+      "warm_beige": "#F5F1EB",
+      "light_gray": "#F8F9FA",
+      "brand_brown": "#CCA590"
+    },
+    "accent_colors": {
+      "soft_pink": "#F4E6E1",
+      "pale_khaki": "#E8E2D5",
+      "dusty_rose": "#D4A5A5",
+      "sage_green": "#B8C5B8",
+      "lavender": "#E1D5E7",
+      "sunshine_yellow": "#F9E79F",
+      "warm_terracotta": "#D4A574",
+      "muted_gold": "#E6C79C"
+    },
+    "text_colors": {
+      "primary_text": "#2C2C2C",
+      "secondary_text": "#666666",
+      "muted_text": "#999999",
+      "link_color": "#CCA590",
+      "link_hover": "#B8956F",
+      "brand_text": "#CCA590"
+    },
+    "ui_colors": {
+      "border_light": "#E5E5E5",
+      "border_medium": "#CCCCCC",
+      "background_overlay": "rgba(0,0,0,0.5)",
+      "success_green": "#28A745",
+      "warning_orange": "#FFC107",
+      "error_red": "#DC3545"
+    }
+  },
+
+  "typography": {
+    "font_families": {
+      "primary": "'TT Jenevers Trl', Helvetica Neue, Arial, sans-serif",
+      "secondary": "Georgia, serif",
+      "body": "system-ui, -apple-system, sans-serif",
+      "logo": "'TT Jenevers Trl', serif"
+    },
+    "font_sizes": {
+      "h1": "2.5rem",
+      "h2": "2rem", 
+      "h3": "1.5rem",
+      "h4": "1.25rem",
+      "body_large": "1.125rem",
+      "body": "1rem",
+      "body_small": "0.875rem",
+      "caption": "0.75rem"
+    },
+    "font_weights": {
+      "light": 300,
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700
+    },
+    "line_heights": {
+      "tight": 1.2,
+      "normal": 1.5,
+      "relaxed": 1.75
+    }
+  },
+
+  "layout_structure": {
+    "header": {
+      "type": "sticky_header",
+      "height": "80px",
+      "background": "#FFFFFF",
+      "border_bottom": "1px solid #E5E5E5",
+      "components": [
+        "announcement_bar",
+        "main_navigation",
+        "logo_center",
+        "search_icon",
+        "account_icon",
+        "cart_icon"
+      ]
+    },
+    "logo": {
+      "file_path": "/docs/Asset 1.svg",
+      "alt_text": "Kaydence & Kaiser",
+      "width": "200px",
+      "height": "82px",
+      "color": "#CCA590",
+      "font_family": "'TT Jenevers Trl', serif",
+      "position": "center",
+      "responsive": {
+        "mobile_width": "150px",
+        "mobile_height": "62px"
+      }
+    },
+    "announcement_bar": {
+      "background": "#2C2C2C",
+      "text_color": "#FFFFFF",
+      "height": "40px",
+      "scrolling_text": true,
+      "messages": [
+        "Sale on now: Get up to 50% off on 340+ items 💫",
+        "Shop the New Kaydence & Kaiser Collection 🌸",
+        "Free Shipping over $100! 📦",
+        "Rated 4.8/5 on 15,000+ Reviews ⭐⭐⭐⭐⭐"
+      ]
+    },
+    "navigation": {
+      "style": "horizontal_mega_menu",
+      "alignment": "center",
+      "hover_effect": "dropdown_with_images",
+      "main_categories": [
+        "New",
+        "Collections", 
+        "Baby 0-3 Yrs",
+        "Girls 2-10 Yrs",
+        "Boys 2-10 Yrs",
+        "Moments",
+        "Everyday",
+        "Sale"
+      ]
+    }
+  },
+
+  "component_styles": {
+    "buttons": {
+      "primary": {
+        "background": "#CCA590",
+        "color": "#FFFFFF",
+        "border": "none",
+        "border_radius": "0px",
+        "padding": "12px 24px",
+        "font_weight": 500,
+        "text_transform": "uppercase",
+        "letter_spacing": "0.5px",
+        "transition": "all 0.3s ease",
+        "hover": {
+          "background": "#B8956F",
+          "transform": "translateY(-1px)"
+        }
+      },
+      "secondary": {
+        "background": "transparent",
+        "color": "#CCA590",
+        "border": "1px solid #CCA590",
+        "border_radius": "0px",
+        "padding": "12px 24px",
+        "font_weight": 500,
+        "text_transform": "uppercase",
+        "letter_spacing": "0.5px",
+        "hover": {
+          "background": "#CCA590",
+          "color": "#FFFFFF"
+        }
+      },
+      "ghost": {
+        "background": "transparent",
+        "color": "#666666",
+        "border": "none",
+        "text_decoration": "underline",
+        "padding": "8px 0px",
+        "hover": {
+          "color": "#2C2C2C"
+        }
+      }
+    },
+    "cards": {
+      "product_card": {
+        "background": "#FFFFFF",
+        "border": "none",
+        "border_radius": "0px",
+        "box_shadow": "none",
+        "padding": "0px",
+        "transition": "transform 0.3s ease",
+        "hover": {
+          "transform": "translateY(-2px)",
+          "box_shadow": "0 4px 12px rgba(0,0,0,0.1)"
+        }
+      },
+      "collection_card": {
+        "background": "#FFFFFF",
+        "border_radius": "8px",
+        "overflow": "hidden",
+        "box_shadow": "0 2px 8px rgba(0,0,0,0.1)",
+        "hover": {
+          "box_shadow": "0 4px 16px rgba(0,0,0,0.15)"
+        }
+      }
+    },
+    "forms": {
+      "input": {
+        "border": "1px solid #CCCCCC",
+        "border_radius": "0px",
+        "padding": "12px 16px",
+        "font_size": "1rem",
+        "background": "#FFFFFF",
+        "focus": {
+          "border_color": "#CCA590",
+          "outline": "none",
+          "box_shadow": "0 0 0 2px rgba(204,165,144,0.1)"
+        }
+      },
+      "select": {
+        "border": "1px solid #CCCCCC",
+        "border_radius": "0px", 
+        "padding": "12px 16px",
+        "background": "#FFFFFF",
+        "appearance": "none"
+      }
+    }
+  },
+
+  "image_treatment": {
+    "product_images": {
+      "aspect_ratio": "1:1",
+      "quality": "high",
+      "format": "webp",
+      "lazy_loading": true,
+      "hover_effect": "zoom_in",
+      "multiple_angles": true
+    },
+    "hero_images": {
+      "aspect_ratio": "16:9",
+      "quality": "high",
+      "overlay": "subtle_gradient",
+      "text_overlay": "center_aligned"
+    },
+    "lifestyle_images": {
+      "style": "natural_lighting",
+      "composition": "minimal_clean",
+      "color_grading": "warm_soft_tones",
+      "models": "children_natural_poses"
+    }
+  },
+
+  "spacing_system": {
+    "base_unit": "8px",
+    "scale": {
+      "xs": "4px",
+      "sm": "8px",
+      "md": "16px",
+      "lg": "24px",
+      "xl": "32px",
+      "2xl": "48px",
+      "3xl": "64px",
+      "4xl": "96px"
+    },
+    "container": {
+      "max_width": "1200px",
+      "padding": "0 20px",
+      "margin": "0 auto"
+    },
+    "grid": {
+      "columns": 12,
+      "gutter": "20px",
+      "breakpoints": {
+        "mobile": "320px",
+        "tablet": "768px",
+        "desktop": "1024px",
+        "wide": "1200px"
+      }
+    }
+  },
+
+  "page_layouts": {
+    "homepage": {
+      "sections": [
+        {
+          "name": "hero_banner",
+          "type": "full_width_image",
+          "content": "Sale announcement with CTA",
+          "height": "400px"
+        },
+        {
+          "name": "featured_collections",
+          "type": "horizontal_scroll",
+          "items_per_view": 5,
+          "spacing": "20px"
+        },
+        {
+          "name": "new_arrivals",
+          "type": "product_grid",
+          "columns": {
+            "mobile": 2,
+            "tablet": 3,
+            "desktop": 4
+          }
+        },
+        {
+          "name": "category_showcase",
+          "type": "image_grid",
+          "layout": "2x2_with_text_overlay"
+        },
+        {
+          "name": "brand_story",
+          "type": "text_with_video",
+          "alignment": "center"
+        },
+        {
+          "name": "instagram_feed",
+          "type": "social_grid",
+          "columns": 6
+        }
+      ]
+    },
+    "product_listing": {
+      "layout": "sidebar_left",
+      "filters": {
+        "position": "left_sidebar",
+        "collapsible": true,
+        "mobile_behavior": "modal_overlay"
+      },
+      "product_grid": {
+        "columns": {
+          "mobile": 2,
+          "tablet": 3,
+          "desktop": 3
+        },
+        "pagination": "load_more_button"
+      },
+      "sorting": {
+        "position": "top_right",
+        "options": [
+          "Featured",
+          "Price: Low to High",
+          "Price: High to Low",
+          "Newest",
+          "Best Selling"
+        ]
+      }
+    },
+    "product_detail": {
+      "layout": "two_column",
+      "image_gallery": {
+        "position": "left",
+        "style": "thumbnail_navigation",
+        "zoom": "hover_to_zoom"
+      },
+      "product_info": {
+        "position": "right",
+        "sections": [
+          "product_title",
+          "price",
+          "size_selector",
+          "quantity_selector",
+          "add_to_cart_button",
+          "product_description",
+          "care_instructions",
+          "size_guide_link",
+          "reviews_summary"
+        ]
+      }
+    }
+  },
+
+  "interactive_elements": {
+    "mega_menu": {
+      "trigger": "hover",
+      "animation": "fade_in",
+      "duration": "300ms",
+      "background": "#FFFFFF",
+      "shadow": "0 4px 12px rgba(0,0,0,0.1)",
+      "columns": 3,
+      "includes_images": true
+    },
+    "product_quick_view": {
+      "trigger": "hover_or_click",
+      "modal_style": "center_overlay",
+      "background": "rgba(0,0,0,0.8)",
+      "content": "product_summary_with_images"
+    },
+    "search": {
+      "style": "overlay_modal",
+      "trigger": "search_icon_click",
+      "features": [
+        "autocomplete",
+        "recent_searches",
+        "popular_searches",
+        "product_suggestions"
+      ]
+    },
+    "cart_drawer": {
+      "position": "right_slide_out",
+      "trigger": "cart_icon_click",
+      "width": "400px",
+      "features": [
+        "item_quantity_adjustment",
+        "remove_items",
+        "subtotal_display",
+        "checkout_button",
+        "continue_shopping_link"
+      ]
+    }
+  },
+
+  "mobile_optimizations": {
+    "navigation": {
+      "style": "hamburger_menu",
+      "position": "full_screen_overlay",
+      "animation": "slide_from_left"
+    },
+    "product_images": {
+      "swipe_gallery": true,
+      "pinch_to_zoom": true,
+      "fullscreen_view": true
+    },
+    "filters": {
+      "style": "bottom_sheet_modal",
+      "sticky_apply_button": true
+    },
+    "checkout": {
+      "single_page_flow": true,
+      "mobile_payment_options": [
+        "Apple Pay",
+        "Google Pay",
+        "Shop Pay"
+      ]
+    }
+  },
+
+  "animations_transitions": {
+    "page_transitions": {
+      "type": "fade",
+      "duration": "300ms",
+      "easing": "ease-in-out"
+    },
+    "hover_effects": {
+      "product_cards": "lift_with_shadow",
+      "buttons": "color_transition",
+      "images": "subtle_zoom"
+    },
+    "loading_states": {
+      "skeleton_screens": true,
+      "spinner_style": "minimal_dots",
+      "color": "#CCCCCC"
+    },
+    "micro_interactions": {
+      "add_to_cart": "button_success_state",
+      "wishlist": "heart_fill_animation",
+      "quantity_change": "number_count_up"
+    }
+  },
+
+  "content_strategy": {
+    "product_names": {
+      "style": "elegant_descriptive",
+      "format": "Material + Style + Pattern/Color",
+      "examples": [
+        "Organic Cotton Dahlia Dress - Penelope Rose Small",
+        "Organic Cotton Arabella Jumpsuit - Gingham Pale Khaki"
+      ]
+    },
+    "collection_names": {
+      "style": "feminine_nature_inspired",
+      "examples": [
+        "Kaydence Collection",
+        "Kaiser Collection",
+        "Harmony Collection",
+        "Serenity Collection",
+        "Grace Collection"
+      ]
+    },
+    "messaging_tone": {
+      "brand_voice": "warm, nurturing, premium",
+      "key_messages": [
+        "Premium Organic Materials",
+        "Sustainable & Ethical",
+        "Designed for Comfort",
+        "Timeless Elegance"
+      ]
+    }
+  },
+
+  "technical_specifications": {
+    "performance": {
+      "page_load_speed": "< 3 seconds",
+      "image_optimization": "webp format with fallbacks",
+      "lazy_loading": "intersection_observer",
+      "caching_strategy": "aggressive_static_assets"
+    },
+    "accessibility": {
+      "wcag_compliance": "AA",
+      "keyboard_navigation": true,
+      "screen_reader_support": true,
+      "color_contrast_ratio": "4.5:1 minimum"
+    },
+    "seo_optimization": {
+      "structured_data": "product_schema",
+      "meta_descriptions": "unique_per_page",
+      "image_alt_text": "descriptive",
+      "url_structure": "clean_hierarchical"
+    }
+  }
+}
